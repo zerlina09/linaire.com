@@ -1,0 +1,370 @@
+:root {
+  --bg: #f7f3ed;
+  --card: #fffdf9;
+  --brown: #6b513a;
+  --dark: #2f261d;
+  --line: #ded6cb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--dark);
+}
+
+/* Navbar */
+.logo {
+  font-family: Georgia, serif;
+  letter-spacing: 8px;
+  font-size: 28px;
+}
+
+.nav {
+  height: 70px;
+  background: #fffdf9cc;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 58px;
+  border-bottom: 1px solid var(--line);
+}
+
+.nav a {
+  color: #2f261d;
+  text-decoration: none;
+  margin: 0 18px;
+  font-size: 14px;
+}
+
+/* Button */
+.btn {
+  background: var(--brown);
+  color: #ffffff !important;
+  border: 0;
+  border-radius: 6px;
+  padding: 12px 28px;
+  text-decoration: none !important;
+  display: inline-block;
+  font-weight: bold;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  opacity: 0.9;
+  text-decoration: none !important;
+}
+
+/* Hero */
+.hero {
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  padding: 50px 110px;
+  background: linear-gradient(120deg, #f7f1e8, #eee4d6);
+}
+
+.hero-text {
+  width: 48%;
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: 58px;
+  font-weight: 400;
+  margin: 0 0 18px;
+}
+
+.hero h2 {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.hero p {
+  line-height: 1.6;
+}
+
+.hero img {
+  width: 45%;
+  border-radius: 0 0 0 80px;
+  object-fit: cover;
+}
+
+/* Features */
+.features {
+  margin: -35px auto 30px;
+  background: #fffdf9;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px #0001;
+  width: 78%;
+  display: flex;
+  justify-content: space-around;
+  padding: 24px;
+}
+
+/* Layout */
+.page {
+  padding: 35px 58px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.row {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+/* Card Produk */
+.card {
+  background: #fffdf9;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+.card div {
+  padding: 14px;
+}
+
+.card h3 {
+  margin: 0 0 10px;
+}
+
+.card p {
+  margin: 6px 0;
+}
+
+/* Foto Produk */
+.card img,
+.produk-img {
+  width: 100% !important;
+  height: 420px !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  background-color: #f7f3ed !important;
+  padding: 8px !important;
+  display: block !important;
+}
+
+/* Panel */
+.panel {
+  background: #fffdf9;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 32px;
+  box-shadow: 0 10px 30px #0001;
+}
+
+/* Form */
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  margin: 8px 0 18px;
+  background: white;
+}
+
+label {
+  font-weight: bold;
+  font-size: 13px;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fffdf9;
+}
+
+th,
+td {
+  border-bottom: 1px solid var(--line);
+  padding: 16px;
+  text-align: left;
+}
+
+.status {
+  border-radius: 12px;
+  padding: 6px 12px;
+  background: #f2df9a;
+}
+
+/* ================= LOGIN ================= */
+
+.login-page{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  background:
+  linear-gradient(
+    rgba(0,0,0,.35),
+    rgba(0,0,0,.35)
+  ),
+  url('../assets/bg-login.jpg');
+
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+}
+
+.login-box{
+  width:420px;
+  padding:40px;
+
+  background:rgba(255,255,255,.15);
+  backdrop-filter:blur(15px);
+
+  border-radius:20px;
+
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+
+  color:#fff;
+}
+
+.login-logo{
+  text-align:center;
+  font-family:Georgia, serif;
+  font-size:36px;
+  letter-spacing:8px;
+  margin-bottom:10px;
+}
+
+.login-subtitle{
+  text-align:center;
+  margin-bottom:25px;
+  font-size:14px;
+}
+
+.login-box input{
+  width:100%;
+  padding:14px;
+  margin-bottom:15px;
+
+  border:none;
+  border-radius:10px;
+
+  font-size:15px;
+}
+
+.login-box input:focus{
+  outline:none;
+}
+
+.login-btn{
+  width:100%;
+  padding:14px;
+
+  border:none;
+  border-radius:10px;
+
+  background:#6b513a;
+
+  color:#fff;
+  font-weight:bold;
+  font-size:15px;
+
+  cursor:pointer;
+  transition:.3s;
+}
+
+.login-btn:hover{
+  background:#4d3928;
+}
+
+.login-footer{
+  text-align:center;
+  margin-top:15px;
+  font-size:13px;
+}
+
+/* Detail Produk */
+.detail-img {
+  width: 430px;
+  height: 430px;
+  object-fit: contain;
+  object-position: center;
+  background-color: #f7f3ed;
+  border-radius: 8px;
+}
+
+.thumb {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  object-position: center;
+  background-color: #f7f3ed;
+  border-radius: 6px;
+  margin-bottom: 14px;
+  cursor: pointer;
+}
+
+.thumb:hover {
+  border: 2px solid var(--brown);
+}
+
+/* Profile */
+.profile-logo {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  object-fit: contain;
+  object-position: center;
+  background-color: #eee4d6;
+  display: block;
+}
+
+/* Link biasa (bukan tombol) */
+.page a:not(.btn) {
+  color: #6b513a;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.page a:not(.btn):hover {
+  text-decoration: underline;
+}
+/* Tombol Detail Produk */
+.btn{
+    background: #000000 !important;
+    color: white !important;
+    font-size: 16px !important;
+    font-weight: bold !important;
+    text-decoration: none !important;
+    text-align: center !important;
+}
+
+.btn:link,
+.btn:visited,
+.btn:hover,
+.btn:active{
+    color: white !important;
+}
+button.btn{
+    cursor: pointer;
+    width: 100%;
+    color: white !important;
+    font-size: 14px !important;
+    font-weight: bold !important;
+}
